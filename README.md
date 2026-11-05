@@ -62,14 +62,18 @@ You may use AWT free of charge for personal and commercial purposes. Redistribut
 
 For complete licensing terms, see [LICENSE.md](LICENSE.md).
 
-## Contact
-
-**Avarwand Software**
-
-📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)
-
-🌐 https://github.com/avarwand/
-
 ---
+
+## About
+
+**Developed by Avarwand Software**
+
+**Initial Release:** October 2026 <br> 
+**Latest Update:** November 2026 (v1.5.1.35)
+
+
+
+📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
+🌐 [github.com/avarwand](https://github.com/avarwand/)
 
 © 2026 Avarwand. All rights reserved.
