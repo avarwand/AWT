@@ -54,13 +54,31 @@ AWT can be useful for:
 * Adjusting power and sleep settings
 * General IT support and administration tasks
 
-## Freeware
+---
 
-AWT is released as **freeware** by **Avarwand Software**.
+## License
 
-You may use AWT free of charge for personal and commercial purposes. Redistribution is permitted under the terms of the included EULA.
+AWT is **freeware**, released under a custom End User License Agreement (EULA) by **Avarwand**.
 
-For complete licensing terms, see [LICENSE.md](LICENSE.md).
+You may use and share AWT free of charge, subject to the terms of the included [LICENSE.md](LICENSE.md).
+
+AWT is provided **"as is"**, without warranty of any kind.
+
+---
+
+## Code Statistics
+
+Initial Release: October 2026  <br>
+Latest Update: November 2026 (v1.5.3.29)
+
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
+
+---
+
+## Contributing
+
+AWT is primarily maintained by Avarwand.
+Suggestions, bug reports, and improvement ideas are welcome. Pull requests are currently not accepted.
 
 ---
 
@@ -68,12 +86,10 @@ For complete licensing terms, see [LICENSE.md](LICENSE.md).
 
 **Developed by Avarwand Software**
 
-**Initial Release:** October 2026 <br> 
-**Latest Update:** November 2026 (v1.5.1.35)
-
-
-
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
 🌐 [github.com/avarwand](https://github.com/avarwand/)
 
 © 2026 Avarwand. All rights reserved.
+
+
+
