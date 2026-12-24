@@ -71,7 +71,7 @@ AWT is provided **"as is"**, without warranty of any kind.
 Initial Release: October 2026  <br>
 Latest Update: November 2026 (v1.5.3.29)
 
-![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity1.svg)
 
 ---
 
