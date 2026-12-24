@@ -4,6 +4,9 @@ Avarwand
 
 # Windows Toolkit
 
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.AWT?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.AWT)
+
+
 </div>
 
 **AWT** is a modern Windows GUI tool that brings the system settings you otherwise reach through many different menus together in one window: antivirus, network, Wi-Fi, devices on your network, user accounts and groups, and power options.
@@ -71,7 +74,7 @@ AWT is provided **"as is"**, without warranty of any kind.
 Initial Release: October 2026  <br>
 Latest Update: November 2026 (v1.5.3.29)
 
-![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity1.svg)
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
 
 ---
 
