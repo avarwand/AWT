@@ -33,9 +33,16 @@ It lets you check and change these settings quickly, without the command line an
 
 ## Installation
 
-Download the latest installer (MSI) from the [GitHub Releases](https://github.com/avarwand/AWT/releases) page and run it.
+The easiest way to install AWT is with WinGet:
+
+```powershell
+winget install Avarwand.AWT
+```
+
+Alternatively, download a release from the [GitHub Releases](https://github.com/avarwand/AWT/releases) page.
 
 When AWT starts, Windows asks whether to allow administrator rights. Choose **Yes** to use all functions, or **No** to run AWT as a normal user with read-only access to protected settings.
+
 
 ## Good to Know
 
